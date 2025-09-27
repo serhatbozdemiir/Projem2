@@ -1,0 +1,692 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{043797FA-724B-4908-8B9A-BFEDF932E9BB}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>oyuntanitim</RootNamespace>
+    <AssemblyName>oyuntanitim</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <Use64BitIISExpress>
+    </Use64BitIISExpress>
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="admin.css" />
+    <Content Include="adminn.aspx" />
+    <Content Include="adminpanel.aspx" />
+    <Content Include="AgeOfEmpires.aspx" />
+    <Content Include="App_Data\Vt1.accdb" />
+    <Content Include="Aramayap.aspx" />
+    <Content Include="AssasinCreed.aspx" />
+    <Content Include="CompanyOfHeroes.aspx" />
+    <Content Include="DdTank.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="Default2.aspx" />
+    <Content Include="Default3.aspx" />
+    <Content Include="DefaultUye.aspx" />
+    <Content Include="DragonAge.aspx" />
+    <Content Include="GodOfWar.aspx" />
+    <Content Include="HalfLife.aspx" />
+    <Content Include="KnightOnline.aspx" />
+    <Content Include="kullaniciyorumugoster.aspx" />
+    <Content Include="kullaniciyorumveritabani.aspx" />
+    <Content Include="LeagueOfLegends.aspx" />
+    <Content Include="LegendOnline.aspx" />
+    <Content Include="LostWithin.aspx" />
+    <Content Include="MassEffect.aspx" />
+    <Content Include="Metin2.aspx" />
+    <Content Include="Oblivion.aspx" />
+    <Content Include="OyunAcilimlari.aspx" />
+    <Content Include="panelgirebilen.aspx" />
+    <Content Include="ResidentEvil.aspx" />
+    <Content Include="Resimler\age1.jpg" />
+    <Content Include="Resimler\age2.jpg" />
+    <Content Include="Resimler\age3.jpg" />
+    <Content Include="Resimler\age4.jpg" />
+    <Content Include="Resimler\asas1.jpg" />
+    <Content Include="Resimler\asas1t.jpg" />
+    <Content Include="Resimler\asas2.jpg" />
+    <Content Include="Resimler\asas2t.jpg" />
+    <Content Include="Resimler\asas3.jpg" />
+    <Content Include="Resimler\asas4.jpg" />
+    <Content Include="Resimler\bombom1.jpg" />
+    <Content Include="Resimler\bombom2.jpg" />
+    <Content Include="Resimler\bombom3.jpg" />
+    <Content Include="Resimler\bombom4.jpg" />
+    <Content Include="Resimler\company1.jpg" />
+    <Content Include="Resimler\company1t.jpg" />
+    <Content Include="Resimler\company2.jpg" />
+    <Content Include="Resimler\company2t.jpg" />
+    <Content Include="Resimler\company3.jpg" />
+    <Content Include="Resimler\company4.jpg" />
+    <Content Include="Resimler\ddtank1.jpg" />
+    <Content Include="Resimler\ddtank2.jpg" />
+    <Content Include="Resimler\dragonage1.jpg" />
+    <Content Include="Resimler\dragonage2.jpg" />
+    <Content Include="Resimler\dragonage3.jpg" />
+    <Content Include="Resimler\dragonage4.jpg" />
+    <Content Include="Resimler\god1.jpg" />
+    <Content Include="Resimler\god1t.jpg" />
+    <Content Include="Resimler\god2.jpg" />
+    <Content Include="Resimler\god2tt.jpg" />
+    <Content Include="Resimler\god3.jpg" />
+    <Content Include="Resimler\god4.jpg" />
+    <Content Include="Resimler\half1t.jpg" />
+    <Content Include="Resimler\half2t.jpg" />
+    <Content Include="Resimler\imagebutton1.png" />
+    <Content Include="Resimler\indir.png" />
+    <Content Include="Resimler\KnightOnline1.jpg" />
+    <Content Include="Resimler\KnightOnline2.jpg" />
+    <Content Include="Resimler\ko1.jpg" />
+    <Content Include="Resimler\ko2.jpg" />
+    <Content Include="Resimler\ko3.jpg" />
+    <Content Include="Resimler\ko4.jpg" />
+    <Content Include="Resimler\legend1.jpg" />
+    <Content Include="Resimler\legend2.jpg" />
+    <Content Include="Resimler\legend3.jpg" />
+    <Content Include="Resimler\legend4.jpg" />
+    <Content Include="Resimler\logo.png" />
+    <Content Include="Resimler\lol1.jpg" />
+    <Content Include="Resimler\lol2.jpg" />
+    <Content Include="Resimler\lol3.jpg" />
+    <Content Include="Resimler\lol4.jpg" />
+    <Content Include="Resimler\lost1.jpg" />
+    <Content Include="Resimler\lost2.jpg" />
+    <Content Include="Resimler\lost3.jpg" />
+    <Content Include="Resimler\lost4.jpg" />
+    <Content Include="Resimler\masseffect1.jpg" />
+    <Content Include="Resimler\masseffect2.jpg" />
+    <Content Include="Resimler\masseffect3.jpg" />
+    <Content Include="Resimler\masseffect4.png" />
+    <Content Include="Resimler\metin1.jpg" />
+    <Content Include="Resimler\metin2.jpg" />
+    <Content Include="Resimler\metin3.jpg" />
+    <Content Include="Resimler\metin4.jpg" />
+    <Content Include="Resimler\mt2t.jpg" />
+    <Content Include="Resimler\mt2tt.jpg" />
+    <Content Include="Resimler\oblivion1.jpg" />
+    <Content Include="Resimler\oblivion2.jpg" />
+    <Content Include="Resimler\oblivion3.jpg" />
+    <Content Include="Resimler\oblivion4.jpg" />
+    <Content Include="Resimler\reklam1.jpg" />
+    <Content Include="Resimler\reklam2.png" />
+    <Content Include="Resimler\reklam3.jpg" />
+    <Content Include="Resimler\reklam4.jpg" />
+    <Content Include="Resimler\reklam5.jpg" />
+    <Content Include="Resimler\reklamanasayfa.jpg" />
+    <Content Include="Resimler\reklamasus.png" />
+    <Content Include="Resimler\reklamgiris.jpg" />
+    <Content Include="Resimler\reklamm1.jpg" />
+    <Content Include="Resimler\reklamm2.jpg" />
+    <Content Include="Resimler\reklamm3.jpg" />
+    <Content Include="Resimler\reklamm4.jpg" />
+    <Content Include="Resimler\reklamm5.jpg" />
+    <Content Include="Resimler\reklammm1.jpg" />
+    <Content Include="Resimler\reklammm2.jpg" />
+    <Content Include="Resimler\reklammm3.png" />
+    <Content Include="Resimler\reklammmm4.jpg" />
+    <Content Include="Resimler\reklammmm5.jpg" />
+    <Content Include="Resimler\reklammmmm1.jpg" />
+    <Content Include="Resimler\reklammmmm2.jpg" />
+    <Content Include="Resimler\reklammmmm3.jpg" />
+    <Content Include="Resimler\reklammmmm4.jpg" />
+    <Content Include="Resimler\reklammmmm5.jpg" />
+    <Content Include="Resimler\reklammmmmm1.jpg" />
+    <Content Include="Resimler\reklammmmmm2.jpg" />
+    <Content Include="Resimler\reklammmmmm3.png" />
+    <Content Include="Resimler\reklammmmmm4.jpg" />
+    <Content Include="Resimler\reklammmmmmm5.png" />
+    <Content Include="Resimler\reklammmmmmmm1.jpg" />
+    <Content Include="Resimler\reklammmmmmmm2.jpg" />
+    <Content Include="Resimler\reklammmmmmmm3.jpg" />
+    <Content Include="Resimler\reklammmmmmmm4.png" />
+    <Content Include="Resimler\reklammmmmmmm5.jpg" />
+    <Content Include="Resimler\reklamoyun.jpg" />
+    <Content Include="Resimler\reklamoyunaçılımları.png" />
+    <Content Include="Resimler\reklamüyeol.png" />
+    <Content Include="Resimler\resident1.jpg" />
+    <Content Include="Resimler\resident1t.jpg" />
+    <Content Include="Resimler\resident2.jpg" />
+    <Content Include="Resimler\resident2t.jpg" />
+    <Content Include="Resimler\resident3.jpg" />
+    <Content Include="Resimler\resident4.jpg" />
+    <Content Include="Resimler\resim.png" />
+    <Content Include="Resimler\Rise1.jpg" />
+    <Content Include="Resimler\Rise2.jpg" />
+    <Content Include="Resimler\Rise3.jpg" />
+    <Content Include="Resimler\Rise4.jpg" />
+    <Content Include="Resimler\rome1.jpg" />
+    <Content Include="Resimler\rome2.jpg" />
+    <Content Include="Resimler\rome3.jpg" />
+    <Content Include="Resimler\rome4.jpg" />
+    <Content Include="Resimler\sanal1.png" />
+    <Content Include="Resimler\sanal2.png" />
+    <Content Include="Resimler\sanal3.png" />
+    <Content Include="Resimler\sanal4.jpg" />
+    <Content Include="Resimler\shakes1.jpg" />
+    <Content Include="Resimler\shakes2.jpg" />
+    <Content Include="Resimler\shakes3.gif" />
+    <Content Include="Resimler\shakes4.jpg" />
+    <Content Include="Resimler\silkroad1.jpg" />
+    <Content Include="Resimler\silkroad2.jpg" />
+    <Content Include="Resimler\silkroad3.jpg" />
+    <Content Include="Resimler\silkroad4.jpg" />
+    <Content Include="Resimler\skyrim1.jpg" />
+    <Content Include="Resimler\skyrim1t.jpg" />
+    <Content Include="Resimler\skyrim2.jpg" />
+    <Content Include="Resimler\skyrim2tt.jpg" />
+    <Content Include="Resimler\skyrim3.jpg" />
+    <Content Include="Resimler\skyrim4.jpg" />
+    <Content Include="Resimler\slender1.png" />
+    <Content Include="Resimler\slender2.jpg" />
+    <Content Include="Resimler\slender3.jpg" />
+    <Content Include="Resimler\slender4.jpg" />
+    <Content Include="Resimler\slenderman1.jpg" />
+    <Content Include="Resimler\slenderman2.jpg" />
+    <Content Include="Resimler\slient1.jpg" />
+    <Content Include="Resimler\slient2.jpg" />
+    <Content Include="Resimler\slient3.jpg" />
+    <Content Include="Resimler\slient4.png" />
+    <Content Include="Resimler\star1.jpg" />
+    <Content Include="Resimler\star2.jpg" />
+    <Content Include="Resimler\star3.jpg" />
+    <Content Include="Resimler\star4.jpg" />
+    <Content Include="Resimler\the-witcher1.jpg" />
+    <Content Include="Resimler\the-witcher2.jpg" />
+    <Content Include="Resimler\theevil1.jpg" />
+    <Content Include="Resimler\theevil2.jpg" />
+    <Content Include="Resimler\theevil3.jpg" />
+    <Content Include="Resimler\theevil4.jpg" />
+    <Content Include="Resimler\travian1.jpg" />
+    <Content Include="Resimler\travian1t.jpg" />
+    <Content Include="Resimler\travian2.jpg" />
+    <Content Include="Resimler\travian2tt.jpg" />
+    <Content Include="Resimler\travian3.jpg" />
+    <Content Include="Resimler\travian4.jpg" />
+    <Content Include="Resimler\wow1.jpg" />
+    <Content Include="Resimler\wow2.jpg" />
+    <Content Include="Resimler\wow3.jpg" />
+    <Content Include="Resimler\wow4.jpg" />
+    <Content Include="RiseOfNations.aspx" />
+    <Content Include="RomeTotalWar.aspx" />
+    <Content Include="Sanalika.aspx" />
+    <Content Include="ShakesAndFidget.aspx" />
+    <Content Include="SilentHill.aspx" />
+    <Content Include="SilkroadOnline.aspx" />
+    <Content Include="siteicerikdüzen.aspx" />
+    <Content Include="Skyrim.aspx" />
+    <Content Include="Slenderman.aspx" />
+    <Content Include="SplinterCell.aspx" />
+    <Content Include="SpryAssets\SpryMenuBar.js" />
+    <Content Include="SpryAssets\SpryMenuBarDown.gif" />
+    <Content Include="SpryAssets\SpryMenuBarDownHover.gif" />
+    <Content Include="SpryAssets\SpryMenuBarHorizontal.css" />
+    <Content Include="SpryAssets\SpryMenuBarRight.gif" />
+    <Content Include="SpryAssets\SpryMenuBarRightHover.gif" />
+    <Content Include="Starcraft.aspx" />
+    <Content Include="Stil.css" />
+    <Content Include="TheEvilWithin.aspx" />
+    <Content Include="TheWitcher.aspx" />
+    <Content Include="TombRaider.aspx" />
+    <Content Include="Travian.aspx" />
+    <Content Include="UyeGoster.aspx" />
+    <Content Include="UyeKayit.aspx" />
+    <Content Include="veritabani.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="Deneme.aspx" />
+    <Content Include="kayitgit.aspx" />
+    <Content Include="WorldOfWarcraft.aspx" />
+    <Content Include="uyebilgigoster.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="admin.Master.cs">
+      <DependentUpon>admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin.Master.designer.cs">
+      <DependentUpon>admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="adminn.aspx.cs">
+      <DependentUpon>adminn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminn.aspx.designer.cs">
+      <DependentUpon>adminn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adminpanel.aspx.cs">
+      <DependentUpon>adminpanel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminpanel.aspx.designer.cs">
+      <DependentUpon>adminpanel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AgeOfEmpires.aspx.cs">
+      <DependentUpon>AgeOfEmpires.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AgeOfEmpires.aspx.designer.cs">
+      <DependentUpon>AgeOfEmpires.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Aramayap.aspx.cs">
+      <DependentUpon>Aramayap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Aramayap.aspx.designer.cs">
+      <DependentUpon>Aramayap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssasinCreed.aspx.cs">
+      <DependentUpon>AssasinCreed.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AssasinCreed.aspx.designer.cs">
+      <DependentUpon>AssasinCreed.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="baglantim.cs" />
+    <Compile Include="CompanyOfHeroes.aspx.cs">
+      <DependentUpon>CompanyOfHeroes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CompanyOfHeroes.aspx.designer.cs">
+      <DependentUpon>CompanyOfHeroes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DdTank.aspx.cs">
+      <DependentUpon>DdTank.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DdTank.aspx.designer.cs">
+      <DependentUpon>DdTank.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default2.aspx.cs">
+      <DependentUpon>Default2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default2.aspx.designer.cs">
+      <DependentUpon>Default2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default3.aspx.cs">
+      <DependentUpon>Default3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default3.aspx.designer.cs">
+      <DependentUpon>Default3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DefaultUye.aspx.cs">
+      <DependentUpon>DefaultUye.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DefaultUye.aspx.designer.cs">
+      <DependentUpon>DefaultUye.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DragonAge.aspx.cs">
+      <DependentUpon>DragonAge.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DragonAge.aspx.designer.cs">
+      <DependentUpon>DragonAge.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GodOfWar.aspx.cs">
+      <DependentUpon>GodOfWar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GodOfWar.aspx.designer.cs">
+      <DependentUpon>GodOfWar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HalfLife.aspx.cs">
+      <DependentUpon>HalfLife.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HalfLife.aspx.designer.cs">
+      <DependentUpon>HalfLife.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="KnightOnline.aspx.cs">
+      <DependentUpon>KnightOnline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="KnightOnline.aspx.designer.cs">
+      <DependentUpon>KnightOnline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="kullaniciyorumugoster.aspx.cs">
+      <DependentUpon>kullaniciyorumugoster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="kullaniciyorumugoster.aspx.designer.cs">
+      <DependentUpon>kullaniciyorumugoster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="kullaniciyorumveritabani.aspx.cs">
+      <DependentUpon>kullaniciyorumveritabani.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="kullaniciyorumveritabani.aspx.designer.cs">
+      <DependentUpon>kullaniciyorumveritabani.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LeagueOfLegends.aspx.cs">
+      <DependentUpon>LeagueOfLegends.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LeagueOfLegends.aspx.designer.cs">
+      <DependentUpon>LeagueOfLegends.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LegendOnline.aspx.cs">
+      <DependentUpon>LegendOnline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LegendOnline.aspx.designer.cs">
+      <DependentUpon>LegendOnline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LostWithin.aspx.cs">
+      <DependentUpon>LostWithin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LostWithin.aspx.designer.cs">
+      <DependentUpon>LostWithin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MassEffect.aspx.cs">
+      <DependentUpon>MassEffect.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MassEffect.aspx.designer.cs">
+      <DependentUpon>MassEffect.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Metin2.aspx.cs">
+      <DependentUpon>Metin2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Metin2.aspx.designer.cs">
+      <DependentUpon>Metin2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Oblivion.aspx.cs">
+      <DependentUpon>Oblivion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Oblivion.aspx.designer.cs">
+      <DependentUpon>Oblivion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OyunAcilimlari.aspx.cs">
+      <DependentUpon>OyunAcilimlari.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OyunAcilimlari.aspx.designer.cs">
+      <DependentUpon>OyunAcilimlari.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="panelgirebilen.aspx.cs">
+      <DependentUpon>panelgirebilen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="panelgirebilen.aspx.designer.cs">
+      <DependentUpon>panelgirebilen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResidentEvil.aspx.cs">
+      <DependentUpon>ResidentEvil.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ResidentEvil.aspx.designer.cs">
+      <DependentUpon>ResidentEvil.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RiseOfNations.aspx.cs">
+      <DependentUpon>RiseOfNations.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RiseOfNations.aspx.designer.cs">
+      <DependentUpon>RiseOfNations.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RomeTotalWar.aspx.cs">
+      <DependentUpon>RomeTotalWar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RomeTotalWar.aspx.designer.cs">
+      <DependentUpon>RomeTotalWar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Sablon.Master.cs">
+      <DependentUpon>Sablon.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Sablon.Master.designer.cs">
+      <DependentUpon>Sablon.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Deneme.aspx.cs">
+      <DependentUpon>Deneme.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Deneme.aspx.designer.cs">
+      <DependentUpon>Deneme.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Sanalika.aspx.cs">
+      <DependentUpon>Sanalika.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Sanalika.aspx.designer.cs">
+      <DependentUpon>Sanalika.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ShakesAndFidget.aspx.cs">
+      <DependentUpon>ShakesAndFidget.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ShakesAndFidget.aspx.designer.cs">
+      <DependentUpon>ShakesAndFidget.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SilentHill.aspx.cs">
+      <DependentUpon>SilentHill.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SilentHill.aspx.designer.cs">
+      <DependentUpon>SilentHill.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SilkroadOnline.aspx.cs">
+      <DependentUpon>SilkroadOnline.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SilkroadOnline.aspx.designer.cs">
+      <DependentUpon>SilkroadOnline.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="siteicerikdüzen.aspx.cs">
+      <DependentUpon>siteicerikdüzen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="siteicerikdüzen.aspx.designer.cs">
+      <DependentUpon>siteicerikdüzen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Skyrim.aspx.cs">
+      <DependentUpon>Skyrim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Skyrim.aspx.designer.cs">
+      <DependentUpon>Skyrim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Slenderman.aspx.cs">
+      <DependentUpon>Slenderman.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Slenderman.aspx.designer.cs">
+      <DependentUpon>Slenderman.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SplinterCell.aspx.cs">
+      <DependentUpon>SplinterCell.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SplinterCell.aspx.designer.cs">
+      <DependentUpon>SplinterCell.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Starcraft.aspx.cs">
+      <DependentUpon>Starcraft.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Starcraft.aspx.designer.cs">
+      <DependentUpon>Starcraft.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TheEvilWithin.aspx.cs">
+      <DependentUpon>TheEvilWithin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TheEvilWithin.aspx.designer.cs">
+      <DependentUpon>TheEvilWithin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TheWitcher.aspx.cs">
+      <DependentUpon>TheWitcher.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TheWitcher.aspx.designer.cs">
+      <DependentUpon>TheWitcher.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TombRaider.aspx.cs">
+      <DependentUpon>TombRaider.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TombRaider.aspx.designer.cs">
+      <DependentUpon>TombRaider.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Travian.aspx.cs">
+      <DependentUpon>Travian.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Travian.aspx.designer.cs">
+      <DependentUpon>Travian.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UyeGoster.aspx.cs">
+      <DependentUpon>UyeGoster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UyeGoster.aspx.designer.cs">
+      <DependentUpon>UyeGoster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UyeKayit.aspx.cs">
+      <DependentUpon>UyeKayit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UyeKayit.aspx.designer.cs">
+      <DependentUpon>UyeKayit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="kayitgit.aspx.cs">
+      <DependentUpon>kayitgit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="kayitgit.aspx.designer.cs">
+      <DependentUpon>kayitgit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="veritabani.aspx.cs">
+      <DependentUpon>veritabani.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="veritabani.aspx.designer.cs">
+      <DependentUpon>veritabani.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WorldOfWarcraft.aspx.cs">
+      <DependentUpon>WorldOfWarcraft.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WorldOfWarcraft.aspx.designer.cs">
+      <DependentUpon>WorldOfWarcraft.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uyebilgigoster.aspx.cs">
+      <DependentUpon>uyebilgigoster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uyebilgigoster.aspx.designer.cs">
+      <DependentUpon>uyebilgigoster.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Sablon.Master" />
+    <Content Include="admin.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <Content Include="Web.sitemap" />
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>0</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:50225/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

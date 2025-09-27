@@ -1,0 +1,167 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Sablon.master.cs" Inherits="oyuntanitim.Sablon" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <link href="Stil.css" rel="stylesheet" /><link href="SpryAssets/SpryMenuBarHorizontal.css" rel="stylesheet" /><script src="SpryAssets/SpryMenuBar.js" type="text/javascript"></script>
+    <title>OyunTanrısı.Net</title>
+    <script src="SpryAssets/SpryMenuBar.js" type="text/javascript"></script>
+<link href="SpryAssets/SpryMenuBarHorizontal.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style12 {
+            width: 246px;
+            height: 114px;
+            border-style: solid;
+            border-width: 1px;
+        }
+        .auto-style13 {
+            background-color: #CCCCCC;
+        }
+        .auto-style14 {
+            background-color: #CCCCCC;
+            height: 14px;
+        }
+        .auto-style15 {
+            width: 401px;
+            height: 100px;
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="ana">
+        <div class="logo">
+            <a href='Default.aspx'><img class="auto-style15" src="Resimler/logo.png" /></a> <asp:TextBox ID="txtcumle" runat="server" Height="16px" Width="213px" value="Hangi Oyunu Arıyorsunuz ?" onfocus="if(this.beenchanged!=true){ this.value = ''}" onblur="if(this.beenchanged!=true) { this.value='Hangi Oyunu Arıyorsunuz ?' }" onchange="this.beenchanged = true;" ></asp:TextBox>
+            
+            <asp:ImageButton ID="btnara" runat="server" Height="25px" ImageUrl="~/Resimler/indir.png" Width="66px" OnClick="btnara_Click" />
+        </div>
+        <div class="giris">
+            <table class="auto-style12">
+                <tr>
+                    <td colspan="3" class="auto-style13">Sayın
+                        <asp:Label ID="LblKullanici" runat="server" Text="Ziyaretçi"></asp:Label>
+&nbsp;Hoş Geldiniz</td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="auto-style13">
+                        <asp:Label ID="LblKulAdi" runat="server" Text="Kullanıcı Adı"></asp:Label>
+                    </td>
+                    <td class="auto-style13">
+                        <asp:TextBox ID="TxtKulAdi" runat="server" Width="116px"></asp:TextBox>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="auto-style13">
+                        <asp:Label ID="LblSifre" runat="server" Text="Şifre"></asp:Label>
+                    </td>
+                    <td class="auto-style13">
+                        <asp:TextBox ID="TxtSifre" runat="server" Width="116px" TextMode="Password"></asp:TextBox>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="auto-style13">
+                        <asp:Button ID="BtnKayit" runat="server" Height="25px" OnClick="BtnKayit_Click" Text="Kaydol" Width="60px" />
+                    </td>
+                    <td class="auto-style13" colspan="2">
+                        <asp:Button ID="BtnCikis" runat="server" Height="25px" Text="Çıkış" Width="50px" OnClick="BtnCikis_Click1" />
+                        <asp:Button ID="BtnGiris" runat="server" Height="25px" OnClick="BtnGiris_Click1" Text="Giriş" Width="59px" />
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center" class="auto-style14">
+                        <asp:Label ID="LblSonuc" runat="server" style="color: #000000; font-weight: 700;"></asp:Label>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="menuust">
+            <asp:SiteMapPath ID="SiteMapPath1" runat="server" Font-Names="Verdana" Font-Size="0.8em" PathSeparator=" : ">
+                <CurrentNodeStyle ForeColor="#333333" />
+                <NodeStyle Font-Bold="True" ForeColor="#284E98" />
+                <PathSeparatorStyle Font-Bold="True" ForeColor="#507CD1" />
+                <RootNodeStyle Font-Bold="True" ForeColor="#507CD1" />
+            </asp:SiteMapPath>
+        </div>
+        <div class="menular" aria-atomic="True" aria-autocomplete="both" aria-busy="True" aria-checked="mixed" aria-disabled="True" aria-dropeffect="execute" aria-expanded="false" aria-grabbed="false" aria-haspopup="True" aria-hidden="True" aria-invalid="spelling" aria-live="polite" aria-multiline="True" aria-multiselectable="True" aria-orientation="vertical" aria-pressed="mixed" aria-readonly="True" aria-relevant="removals" aria-required="True" aria-selected="true" aria-sort="other" contenteditable="false" dir="rtl">
+            <ul id="MenuBar1" class="MenuBarHorizontal">
+  <li><a href="Default.aspx">Ana Sayfa</a>  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">MMORPG Oyunlar</a>
+    <ul>
+      <li><a href="KnightOnline.aspx">Knight Online</a></li>
+      <li><a href="Metin2.aspx">Metin 2</a></li>
+      <li><a href="LeagueOfLegends.aspx">League Of Legends</a></li>
+      <li><a href="WorldOfWarcraft.aspx">World of Warcraft</a></li>
+      <li><a href="SilkroadOnline.aspx">Silkroad Online</a></li>
+    </ul>
+  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">RTS Oyunlar</a>
+    <ul>
+      <li><a href="CompanyOfHeroes.aspx">Company of Heroes</a></li>
+      <li><a href="RomeTotalWar.aspx">Rome Total War</a></li>
+      <li><a href="AgeOfEmpires.aspx">Age of Empires</a></li>
+      <li><a href="RiseOfNations.aspx">Rise of Nations</a></li>
+      <li><a href="Starcraft.aspx">Starcraft</a></li>
+        
+    </ul>
+  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">TPS Oyunlar</a>
+    <ul>
+      <li><a href="GodOfWar.aspx">God Of War</a></li>
+      <li><a href="AssasinCreed.aspx"> Assasin's Creed</a></li>
+      <li><a href="TombRaider.aspx">Tomb Raider</a></li>
+      <li><a href="SplinterCell.aspx">Splinter Cell</a></li>
+      <li><a href="HalfLife.aspx">Half-Life</a></li>
+    </ul>
+  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">RPG Oyunlar</a>
+    <ul>
+      <li><a href="TheWitcher.aspx">The Witcher Serisi</a></li>
+      <li><a href="Skyrim.aspx">Skyrim Serisi</a></li>
+      <li><a href="MassEffect.aspx">Mass Effect Serisi</a></li>
+      <li><a href="DragonAge.aspx">Dragon Age</a></li>
+      <li><a href="Oblivion.aspx">Oblivion</a></li>
+    </ul>
+  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">Web Tabanl&#305; Oyunlar</a>
+    <ul>
+      <li><a href="Sanalika.aspx">Sanalika</a></li>
+      <li><a href="DdTank.aspx">DDTanK</a></li>
+      <li><a href="LegendOnline.aspx">Legend Online</a></li>
+      <li><a href="Travian.aspx">Travian</a></li>
+      <li><a href="ShakesAndFidget.aspx">Shakes And Fidget</a></li>
+    </ul>
+  </li>
+  <li><a href="#" class="MenuBarItemSubmenu">SH Oyunlar</a>
+    <ul>
+      <li><a href="Slenderman.aspx">Slenderman</a></li>
+      <li><a href="ResidentEvil.aspx">Resident Evil</a></li>
+      <li><a href="SilentHill.aspx">Silent Hill</a></li>
+      <li><a href="TheEvilWithin.aspx">The Evil Within</a></li>
+      <li><a href="LostWithin.aspx">Lost W&#305;th&#305;n</a></li>
+    </ul>
+  </li>
+  <li><a href="OyunAcilimlari.aspx">Oyun K&#305;saltma A&ccedil;&#305;l&#305;mlar&#305;</a></li>
+</ul>
+<script type="text/javascript">
+    var MenuBar1 = new Spry.Widget.MenuBar("MenuBar1", { imgDown: "SpryAssets/SpryMenuBarDownHover.gif", imgRight: "SpryAssets/SpryMenuBarRightHover.gif" });
+</script>
+        </div>
+        <div class="icerik">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <br />
+        </div>
+        <div class="menualt">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <div class="alt"><strong>OyunKralı.Net İstatistlikleri<br />
+            </strong></div>
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,65 @@
+﻿.ana
+{
+	width:1035px;
+	height:auto;
+	background-color:#CCCCCC;
+	position:relative;
+	margin:auto;
+}
+.logo
+{
+	width: 1025px;
+	height: 100px;
+	background-color:white;
+	margin: 5px;
+    }
+.menuust
+{
+    float:left;
+	width: 770px;
+	height:130px;
+	background-color:gray;
+	margin:5px;
+    background-image:url("Resimler/resim.png");
+}
+.icerik
+{
+	float:left;
+	width: 770px;
+	min-height:630px;
+	background-color:#CCCCCC;
+	margin:5px;
+}
+.giris
+{
+	float:right;
+	width: 245px;
+	height:131px;
+	background-color:#505664;
+	margin:5px;
+}
+.menualt
+{
+	float: right;
+	width: 245px;
+	height: 630px;
+	background-color:gray;
+	margin: 5px;
+}
+.alt
+{
+	clear:both;
+	width: 1025px;
+	height: 90px;
+	background-color:gray;
+	margin: 5px;
+}
+.menular
+{
+    clear:both;
+    float:left;
+	width: 1025px;
+	height: 55px;
+	background-color:white;
+	margin: 5px;
+}

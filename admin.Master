@@ -1,0 +1,52 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="admin.master.cs" Inherits="oyuntanitim.admin.admin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Oyuntanrisi.Net/Admin</title>
+    <link href="admin.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="kutu">
+            <div class="slider">
+                <table>
+                <tr>
+            <td class="auto-style16" colspan="2" style="text-align: center; text-decoration: underline; font-weight: 700; background-color: #2a595c;">Admin Paneli</td>
+        </tr>
+                    </table>
+            </div>
+            
+            
+            <div class="govde">
+                <div class="govdesol"> 
+                    <div class="govdesolbaslik">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MENÜLER</div>
+                    <div class="govdesolicerik">
+
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;"> <asp:Button ID="btnveritabani" runat="server" Text="-Üye Veritabanı İşlemleri" Width="264px" Height="25px" OnClick="btnveritabanı_Click" /></div>
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;"> <asp:Button ID="btnüyebilgi" runat="server" Text="-Üye Bilgilerini Görüntüle" Height="25px" Width="264px" OnClick="btnüyebilgi_Click" /></div>
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;">
+                            <asp:Button ID="btnkulyorum" runat="server" Text="-Kullanıcı Yorumları" Width="264px" Height="25px" OnClick="btnkulyorum_Click" /></div>
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;">
+                            <asp:Button ID="btnkulyorumveri" runat="server" Text="-Kullanıcı Yorum Veritabanı İşlemleri" OnClick="btnkulyorumveri_Click" Width="265px" Height="25px" /></div>
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;">
+                            <asp:Button ID="btnyonetici" runat="server" Text="-Panel Giriş Bilgileri" Height="25px" Width="265px" OnClick="btnyonetici_Click" /></div>
+                        <div style="height: 25px;color:#2a595c; font-weight:bolder;">
+                            <asp:Button ID="siteicerik" runat="server" Text="-Site İçerigini Düzenle" Height="25px" OnClick="siteicerik_Click" Width="265px" /></div>
+                        
+                    </div>
+                </div>
+                <div class="govdesag">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+                    </asp:ContentPlaceHolder>
+                </div>
+                
+            </div>
+        </div>
+    </form>
+</body>
+</html>

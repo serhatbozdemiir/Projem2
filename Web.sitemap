@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+  <siteMapNode url="Default.aspx" title="Ana Sayfa"  description="Ana Sayfa">
+
+     <siteMapNode url="" title="MMORPG Oyunlar"  description="MMORPG Oyunlar" >
+      <siteMapNode url="KnightOnline.aspx" title="Knight Online"  description="Knight Online" />
+       <siteMapNode url="Metin2.aspx" title="Metin2"  description="Metin2" />
+        <siteMapNode url="LeagueOfLegends.aspx" title="League Of Legends"  description="League Of Legends" />
+         <siteMapNode url="WorldOfWarcraft.aspx" title="World Of Warcraft"  description="World Of Warcraft" />
+           <siteMapNode url="SilkroadOnline.aspx" title="Silkroad Online"  description="Silkroad Online" />
+
+    </siteMapNode>
+
+     <siteMapNode url="" title="RTS Oyunlar"  description="RTS Oyunlar" >
+      <siteMapNode url="CompanyOfHeroes.aspx" title="Company Of Heroes"  description="Company Of Heroes" />
+       <siteMapNode url="RomeTotalWar.aspx" title="Rome Total War"  description="Rome Total War" />
+         <siteMapNode url="AgeOfEmpires.aspx" title="Age Of Empires"  description="Age Of Empires" />
+          <siteMapNode url="RiseOfNations.aspx" title="Rise Of Nations"  description="Rise Of Nations" />
+           <siteMapNode url="Starcraft.aspx" title="Starcraft"  description="Starcraft" />
+
+    </siteMapNode>
+
+     <siteMapNode url="" title="TPS Oyunlar"  description="TPS Oyunlar" >
+      <siteMapNode url="GodOfWar.aspx" title="God Of War"  description="God Of War" />
+       <siteMapNode url="AssasinCreed.aspx" title="Assassin's Creed"  description="Assassin's Creed" />
+        <siteMapNode url="TombRaider.aspx" title="Tomb Raider"  description="Tomb Raider" />
+         <siteMapNode url="SplinterCell.aspx" title="Splinter Cell"  description="Splinter Cell" />
+          <siteMapNode url="HalfLife.aspx" title="Half-Life"  description="Half-Life" />
+
+    </siteMapNode>
+
+     <siteMapNode url="" title="RPG Oyunlar"  description="RPG Oyunlar" >
+      <siteMapNode url="TheWitcher.aspx" title="The Witcher"  description="The Witcher" />
+       <siteMapNode url="Skyrim.aspx" title="Skyrim"  description="Skyrim" />
+        <siteMapNode url="MassEffect.aspx" title="Mass Effect"  description="Mass Effect" />
+         <siteMapNode url="DragonAge.aspx" title="Dragon Age"  description="Dragon Age" />
+          <siteMapNode url="Oblivion.aspx" title="Oblivion"  description="Oblivion" />
+
+    </siteMapNode>
+
+     <siteMapNode url="" title="Web Tabanlı Oyunlar"  description="Web Tabanlı Oyunlar" >
+      <siteMapNode url="Sanalika.aspx" title="Sanalika"  description="Sanalika" />
+       <siteMapNode url="DdTank.aspx" title="DDTANK"  description="DDTANK" />
+        <siteMapNode url="LegendOnline.aspx" title="Legend Online"  description="Legend Online" />
+         <siteMapNode url="Travian.aspx" title="Travian"  description="Travian" />
+          <siteMapNode url="ShakesAndFidget.aspx" title="Shakes And Fidget"  description="Shakes And Fidget" />
+
+    </siteMapNode>
+
+     <siteMapNode url="" title="SH Oyunlar"  description="SH Oyunlar" >
+      <siteMapNode url="Slenderman.aspx" title="Slenderman"  description="Slenderman" />
+       <siteMapNode url="ResidentEvil.aspx" title="Resident Evil"  description="Resident Evil" />
+        <siteMapNode url="SilentHill.aspx" title="Silent Hill"  description="Silent Hill" />
+         <siteMapNode url="TheEvilWithin.aspx" title="The Evil Within"  description="The Evil Within" />
+          <siteMapNode url="LostWithin.aspx" title="Lost Within"  description="Lost Within" />
+
+    </siteMapNode>
+
+    <siteMapNode url="OyunAcilimlari.aspx" title="Oyun Kısaltmaları Açılımları"  description="Oyun Kısaltmaları Açılımları" >
+
+    </siteMapNode>
+
+  </siteMapNode>
+      
+</siteMap>
